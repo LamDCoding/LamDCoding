@@ -5,8 +5,8 @@ Welcome to my page!
 I'm Derrick Lam, a Computer Hardware Engineer from Toronto, Canada.
 
 ## About Me
-- Computer Hardware Engineering student at TMU
-- I love in FPGA, embedded systems, AI, and hardware design!
+- Computer Engineering student at TMU
+- I love in AI, ML, Embedded Systems, & FPGAs!
 - Currently working on projects in VHDL, Verilog, Python, Java, and learning more about AI.
 
 ## My Loadout
