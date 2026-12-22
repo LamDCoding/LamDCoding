@@ -1,26 +1,37 @@
-# A few projects, a lot of learning. 👋
+# Hey, I'm Derrick 👋
 
-Welcome to my page!
+**Building AI systems with a hardware mindset.**
 
-I'm Derrick Lam, a Computer Hardware Engineer from Toronto, Canada.
+I'm a fourth-year Computer Engineering student at Toronto Metropolitan University, based in Toronto, Canada. I enjoy building practical AI applications and understanding the hardware that makes them run.
 
-## About Me
-- Computer Engineering student at TMU
-- I love in AI, ML, Embedded Systems, & FPGAs!
-- Currently working on projects in VHDL, Verilog, Python, Java, and learning more about AI.
+My interests lie in LLM training and inference, AI agents, test automation, and efficient computing. I also work with FPGA designs and embedded systems, where I get to see software and digital logic come together.
 
-## My Loadout
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,python,linux,git,github,matlab,arduino,bash&perline=5)](https://skillicons.dev)
+[Connect on LinkedIn](https://www.linkedin.com/in/derrick-lam-09575b219/)
 
-## Projects
-- FPGA RISC CPU
-- Digital Clock in Verilog
-- AI + FPGA project ideas
-- Operating Systems labs in C
+## What I've been building
 
-## Connect with me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](your-linkedin-link)
-[![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)](https://github.com/yourusername)
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [Local AI Web Summarizer](https://github.com/LamDCoding/Ollama-Web-Summarizer) | Extracts webpage text and generates summaries using a local model instead of a cloud AI API. | Python · Ollama · Llama 3.2 |
+| [FPGA Digital Clock](https://github.com/LamDCoding/Verilog-Digital-Clock) | Implements a 24-hour clock with a multiplexed seven-segment display, button debouncing, and time adjustment. | Verilog · FPGA |
+
+## What I work on
+
+- **AI systems:** LLM-powered tools, agents, retrieval-augmented generation, local inference and evaluation.
+- **Hardware:** FPGA and digital logic design, computer architecture and embedded systems.
+- **Reliability:** automated validation, reproducible benchmarks, debugging and test tooling.
+
+## Experience
+
+- **AI Automation Developer Intern · Spotwork** — developed AI workflow validation and repeatable evaluation tooling.
+- **VP of Infrastructure · TMU AI & Machine Learning Association** — led a team building an AI-powered website.
+
+## Toolbox
+
+**Languages:** Python · C/C++ · Java · VHDL · Verilog  
+**AI & software:** LangGraph · FastAPI · Ollama · Git · Linux  
+**Hardware & analysis:** Vivado · MATLAB · ESP32
 
 ---
-Thanks for visiting my profile!
+
+Curious about how AI systems can become faster, more reliable, and more efficient, from software down to hardware.
